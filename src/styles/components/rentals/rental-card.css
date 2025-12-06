@@ -1,0 +1,65 @@
+.rental-card {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .8rem;
+}
+
+.rental-card__info {
+  max-width: 70%;
+}
+
+.rental-card__title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.rental-card__author {
+  margin: .2rem 0 .6rem 0;
+  color: var(--muted);
+}
+
+.rental-card__date {
+  margin: .2rem 0;
+  color: #333;
+}
+
+.rental-card__actions {
+  display: flex;
+  align-items: center;
+}
+
+.rental-card__extend {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: .5rem .9rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background .2s;
+}
+
+.rental-card__extend:hover {
+  background: #4338ca;
+}
+
+.rental-card__remove {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: .6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: .5rem;
+  transition: background .2s ease;
+}
+
+.rental-card__remove:hover {
+  background: #e60000;
+}

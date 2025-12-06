@@ -1,0 +1,113 @@
+[
+  {
+    "id": "1",
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "year": 1967,
+    "isbn10": "0307474720",
+    "isbn13": "9780307474728",
+    "cover": "https://m.media-amazon.com/images/I/81rEWmLXliL._AC_UF1000,1000_QL80_.jpg",
+    "short": "Realismo mágico clásico.",
+    "long": "Una novela emblemática de la literatura hispanoamericana."
+  },
+  {
+    "id": "2",
+    "title": "Don Quijote de la Mancha",
+    "author": "Miguel de Cervantes",
+    "year": 1605,
+    "isbn10": "8491050271",
+    "isbn13": "9788491050272",
+    "cover": "https://www.tornamesa.co/imagenes/9788491/978849105753.GIF",
+    "short": "La novela clásica española.",
+    "long": "La historia de un caballero y su fiel escudero."
+  },
+  {
+    "id": "3",
+    "title": "La ciudad y los perros",
+    "author": "Mario Vargas Llosa",
+    "year": 1963,
+    "isbn10": "0140154930",
+    "isbn13": "9780140154937",
+    "cover": "https://images.cdn1.buscalibre.com/fit-in/360x360/46/0c/460cf768bec27103e3d93791c2770ba5.jpg",
+    "short": "Novela sobre la vida en un colegio militar.",
+    "long": "Una visión crítica de la sociedad peruana."
+  },
+  {
+    "id": "4",
+    "title": "El principito",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943,
+    "isbn10": "0156012197",
+    "isbn13": "9780156012195",
+    "cover": "https://www.tornamesa.co/imagenes/9789584/978958420138.GIF",
+    "short": "Fábula poética para todas las edades.",
+    "long": "Un cuento con lecciones sobre la vida y la amistad."
+  },
+  {
+    "id": "5",
+    "title": "La sombra del viento",
+    "author": "Carlos Ruiz Zafón",
+    "year": 2001,
+    "isbn10": "0143126393",
+    "isbn13": "9780143126393",
+    "cover": "https://www.tornamesa.co/imagenes/9786287/978628757467.GIF",
+    "short": "Misterio literario ambientado en Barcelona.",
+    "long": "Inicio de la saga del Cementerio de los Libros Olvidados."
+  },
+  {
+    "id": "6",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isbn10": "0451524934",
+    "isbn13": "9780451524935",
+    "cover": "https://prodimage.images-bn.com/pimages/9780452262935_p0_v6_s1200x630.jpg",
+    "short": "Distopía clásica.",
+    "long": "Una sociedad vigilada por el 'Gran Hermano', crítica al totalitarismo y la manipulación."
+  },
+
+  {
+    "id": "8",
+    "title": "Crimen y castigo",
+    "author": "Fiódor Dostoievski",
+    "year": 1866,
+    "isbn10": "0140449132",
+    "isbn13": "9780140449136",
+    "cover": "https://m.media-amazon.com/images/I/81OthjkJBuL.jpg",
+    "short": "Clásico ruso.",
+    "long": "Una profunda exploración de la culpa, la redención y la naturaleza humana tras un asesinato."
+  },
+  {
+    "id": "9",
+    "title": "Matar a un ruiseñor",
+    "author": "Harper Lee",
+    "year": 1960,
+    "isbn10": "0061120081",
+    "isbn13": "9780061120084",
+    "cover": "https://panamericana.vtexassets.com/arquivos/ids/461870/matar-a-un-ruisenor-9780718076375.jpg?v=638012092271930000",
+    "short": "Novela sobre justicia y racismo.",
+    "long": "Una historia sobre la infancia, la moral y la lucha contra la injusticia en el sur de Estados Unidos."
+  },
+  {
+    "id": "10",
+    "title": "Cumbres borrascosas",
+    "author": "Emily Brontë",
+    "year": 1847,
+    "isbn10": "0141439556",
+    "isbn13": "9780141439556",
+    "cover": "https://libreriafrancesa.com.co/cdn/shop/files/9789585573345_1200x1200.jpg?v=1725049419",
+    "short": "Clásico de amor y venganza.",
+    "long": "Una apasionada e intensa historia de amor, odio y destino en los páramos de Yorkshire."
+  },
+  {
+    "id": "11",
+    "title": "El alquimista",
+    "author": "Paulo Coelho",
+    "year": 1988,
+    "isbn10": "0061122416",
+    "isbn13": "9780061122415",
+    "cover": "https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg",
+    "short": "Fábula espiritual.",
+    "long": "La historia de un joven pastor andaluz en busca de un tesoro y su propia leyenda personal."
+  }
+]

@@ -1,0 +1,89 @@
+.footer {
+  background: var(--card);
+  padding: 2.4rem 0;
+  margin-top: 4rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* LOGO */
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .8rem;
+}
+
+.footer__logo {
+  width: 42px;
+  height: 42px;
+}
+
+.footer__brand-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* TEXTO */
+.footer__text {
+  margin: 0.2rem 0 1rem;
+  color: var(--muted);
+}
+
+/* ENLACES */
+.footer__links {
+  margin: .6rem 0 1rem;
+}
+
+.footer__link {
+  margin: 0 .7rem;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+}
+
+/* REDES SOCIALES */
+.footer__social {
+  display: flex;
+  gap: 1rem;
+  margin: .5rem 0 1rem;
+}
+
+.footer__social-link img {
+  width: 28px;
+  height: 28px;
+  opacity: 0.85;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.footer__social-link img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* FOOTER FINAL MESSAGE */
+.footer__crafted {
+  color: var(--muted);
+  font-size: .95rem;
+  margin-top: .5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 550px) {
+  .footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+  }
+}

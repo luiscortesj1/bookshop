@@ -1,0 +1,22 @@
+.books__header {
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+}
+
+.books__title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.books__subtitle {
+  margin-top: .3rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.books__loading,
+.books__error {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--muted);
+}
